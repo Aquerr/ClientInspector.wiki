@@ -1,0 +1,33 @@
+## Configuration
+
+Client Inspector has a very simple config file with just few properties.
+Every property has comment above it. Read it please to get to know how does it work.
+
+If the config file will change in the future, this page will update accordingly.
+
+***
+Client Inspector config file:
+`# Conifg file for ClientInspector v2.0.0`
+
+`# Set of commands that should be run against the player when 'mod list' is not received by the server.`
+`# ClientInspector normally sends a modlist request to the ClientInspector located on the client side and awaits a response for 10 seconds.`
+`# Use %PLAYER% placeholder to target the player. This placeholder will be replaced with the actual player by the plugin.`
+`# Note: Don't put the slash "/" in front of the command.`
+`# E.g. commands_to_run_when_modlist_not_received=["kick %PLAYER% ClientInspector not installed on the client side"]`
+`commands_to_run_when_modlist_not_received = []`
+
+`# Set of commands that should be run against the player after detecing a mod from the 'mods_to_detect' list.`
+`# Use %PLAYER% placeholder to target the player. This placeholder will be replaced with the actual player by the plugin.`
+`# Note: Don't put the slash "/" in front of the command.`
+`# E.g. commands_to_run=["ban %PLAYER%", "jail %PLAYER% specialjail"]`
+`commands_to_run = []`
+
+`# Mods that plugin should search for in the connecting player's mod-list.`
+`# Regex is supported and it preforms checks case-insensitive.`
+`# E.g. Pattern ".*XRay.*" will match all mods names with word "xray".`
+`# E.g. mods_to_detect=["forge", "xray", ".*xray.*", ".*cheats.*"]`
+`mods_to_detect = [`
+    `".*xray.*"`
+`]`
+
+***
