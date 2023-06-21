@@ -7,7 +7,7 @@ It is strongly recommend to use the **latest version** in case to avoid bugs and
 
 ***
 
-Since 1.16.5, Client Inspector have to be installed both on your client and server. This is due to maximize server security and mod usage and.
+Since 1.16.5, Client Inspector has to be installed both on your client and server. This is due to maximize server security and mod usage and.
 
 After download, go to your server directory and place **ClientInspector.jar** in your **mods** folder. 
 We are assuming you have set up your sever already.
