@@ -1,14 +1,16 @@
 ## Configuration
 
-Client Inspector has a very simple config file with just few properties.
+Client Inspector generates a very simple config file on your server startup with just few properties.
 Every property has comment above it. Read it please to get to know how does it work.
 
 If the config file will change in the future, this page will update accordingly.
 
+**Note: Client Inspector does not generate config file on client side, as it is... pointless. :)**
+
 ***
 Client Inspector config file:
 ```
-# Config file for ClientInspector v2.0.2
+# Config file for ClientInspector v2.0.3
 
 # Set of commands that should be run against the player when 'mod list' is not received by the server.
 # ClientInspector normally sends a modlist request to the ClientInspector located on the client side and awaits a response for the time specified in mod_list_await_time option.
@@ -36,6 +38,18 @@ mods_to_detect = [
     ".*xray.*"
 ]
 
+# Makes "mods_to_detect" list being treated as whitelist instead of blacklist.
+# That means, connecting player is REQUIRED to have ONLY mods that are listed in "mods_to_detect" list.
+# Default: false
+treat_mods_to_detect_as_whitelist=false
+
+# Log message format
+# {0} = Time
+# {1} = Player Name
+# {2} = Player UUID
+# {3} = Player IP
+# {4} = Detected not allowed mods, comma separated
+not_allowed_mods_log_message_format="[{0}] Player [name={1}, uuid={2}] connected from [{3}] with not allowed mods [{4}]"
 ```
 
 ***
